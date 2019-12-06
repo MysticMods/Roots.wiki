@@ -3,23 +3,23 @@ Targets: (in no particular order)
 1. Implementation of deferred registry or Registrate
 2. Standard implementation for crops (cf. Aubergine)
 3. Tool material &c for Living tools
-  a. Terrastone tools
-  b. Runic tools
-  c. Runed obsidial tools
+*   a. Terrastone tools
+*   b. Runic tools
+*   c. Runed obsidial tools
 4. Right-click functionality for knives that strips bark, with left click breaking for bark + stripped log
 5. Reimplement everything (including Moss Configuration) as a JSON recipe
-  a. Animal Harvest
-  b. Apothecary Pouch recipe (custom IRecipe)
-  c. Bark Recipe
-  d. Fey Crafting Recipe
-  e. Flower Recipe
-  f. Mortar Recipe
-    i. Spell Recipe
-  g. Pacifist Entry
-  h. Pyre Crafting Recipe
-  i. Runic Carving Recipe (I'm not sure how we want to progress with this)
-  j. Runic Shearing Recipes (including entity)
-  k. Transmutation Recipe
+*   a. Animal Harvest
+*   b. Apothecary Pouch recipe (custom IRecipe)
+*   c. Bark Recipe
+*   d. Fey Crafting Recipe
+*   e. Flower Recipe
+*   f. Mortar Recipe
+*   *   i. Spell Recipe
+*   g. Pacifist Entry
+*   h. Pyre Crafting Recipe
+*   i. Runic Carving Recipe (I'm not sure how we want to progress with this)
+*   j. Runic Shearing Recipes (including entity)
+*   k. Transmutation Recipe
 6. Reimplement potions
 7. Reimplement particles
 8. Reimplement network packets (but let's just have 1 packet for particles and the value passed in determines what type of particle)
