@@ -1,4 +1,4 @@
-Back to: [[Crafting]]
+Back to: [[Book-Crafting|Crafting]]
 
 Category description for Resources
 ==================================
