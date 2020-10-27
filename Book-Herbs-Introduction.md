@@ -1,4 +1,4 @@
-Back to [[Book-Herbs|Herbs]].
+Back to [[Herbs|Book-Herbs]].
 
 Herbs
 =====
