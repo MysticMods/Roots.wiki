@@ -49,6 +49,7 @@ Main landing page for book
       * [[Radiance|Book-Spells-Radiance]]
       * [[Rose Thorns|Book-Spells-Rose Thorns]]
       * [[Sanctuary|Book-Spells-Sanctuary]]
+      * [[Saturate|Book-Spells-Saturate]]
       * [[Shatter|Book-Spells-Shatter]]
       * [[Sky Soarer|Book-Spells-Sky Soarer]]
       * [[Storm Cloud|Book-Spells-Storm Cloud]]
