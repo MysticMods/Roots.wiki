@@ -65,6 +65,7 @@
         * [[Wildewheet Bread|Book-Crafting-Resources-Wildewheet Bread]]
         * [[Runestone|Book-Crafting-Resources-Runestone]]
         * [[Runed Obsidian|Book-Crafting-Resources-Runed Obsidian]]
+        * [[Runed Wood|Book-Crafting-Resources-Runed Wood]]
         * [[Runic Dust|Book-Crafting-Resources-Runic Dust]]
         * [[Bark|Book-Crafting-Resources-Bark]]
         * [[Wildwood|Book-Crafting-Resources-Wildwood]]
