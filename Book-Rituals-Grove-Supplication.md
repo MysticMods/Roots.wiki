@@ -2,3 +2,5 @@ Back to [[Rituals|Book-Rituals]].
 
 Grove Supplication
 ==================
+
+```Supplicates and entreats the spirits of the fey to come forth to a nearby, anchoring Grove Stone. After its activation, the stone itself, acting as an anchor or a gateway, will visibly pull energy towards itself.$(br2)As time progresses, the activated Stone will begin transforming the world around it.```
